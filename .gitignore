@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Data (local database & screenshots)
+data/
+
+# Temp files
+*.pyc
+__pycache__/
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Electron build output
+out/
+release/

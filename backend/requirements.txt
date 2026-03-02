@@ -7,5 +7,5 @@ pyperclip==1.8.2
 watchdog==3.0.0
 whoosh==2.7.4
 pywin32==306
-scikit-learn==1.4.0
+scikit-learn==1.5.0
 pynput==1.7.6
